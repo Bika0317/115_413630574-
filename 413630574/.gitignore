@@ -6,3 +6,13 @@
 *.fls
 *.fdb_latexmk
 *.xdv
+*.synctex(busy)
+*.bbl
+*.blg
+*.bcf
+*.run.xml
+*.lof
+*.lot
+*.nav
+*.snm
+*.vrb
